@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BLOGSITE - Jether D. Seraspe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-animated"></div>
+  <div class="particles" id="particles"></div>
+
+  <nav class="navbar">
+    <div class="logo">BLOGSITE</div>
+    <ul class="nav-menu" id="navMenu">
+      <li><a class="nav-link active" onclick="showSection('home')">Home</a></li>
+      <li><a class="nav-link" onclick="showSection('ojt')">OJT Journey</a></li>
+      <li><a class="nav-link" onclick="showSection('agency')">Agency</a></li>
+      <li><a class="nav-link" onclick="showSection('about')">About</a></li>
+    </ul>
+    <div class="mobile-menu" onclick="toggleMenu()">
+      <svg width="28" height="28" fill="white" viewBox="0 0 20 20">
+        <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </nav>
+
+  <main class="main-content">
+    <section id="home" class="active">
+      <div class="hero-section">
+        <div class="hero-text">
+          <h1>Digital Creator & Developer</h1>
+          <p>Crafting elegant solutions through code and design. Passionate about creating experiences that matter.</p>
+          <div class="btn-group">
+            <a class="btn btn-primary" onclick="showSection('about')">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"/>
+              </svg>
+              About Me
+            </a>
+            <a class="btn btn-outline" onclick="showSection('ojt')">View Journey</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="utils/received_1290440351634360.jpg" alt="Jether Seraspe" onerror="this.style.display='none';">
+        </div>
+      </div>
+    </section>
+
+    <section id="agency">
+      <div class="content-grid">
+        <div class="agency-header">
+          <img src="utils/received_735523679199514.jpeg" alt="NEMSU Registrar" class="agency-image" onerror="this.style.display='none';">
+          <h2 class="agency-title">NEMSU MAIN-REGISTRAR OFFICE</h2>
+        </div>
+        
+        <div class="card">
+          <h3 style="font-size: 2rem; margin-bottom: 2rem; text-align: center;">Contact Information</h3>
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="28" height="28" fill="white" viewBox="0 0 20 20">
+                  <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                </svg>
+              </div>
+              <div style="font-weight: 700; margin-bottom: 0.5rem;">Telephone</div>
+              <div style="color: #3b82f6;">086-214-5069</div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="28" height="28" fill="white" viewBox="0 0 20 20">
+                  <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                </svg>
+              </div>
+              <div style="font-weight: 700; margin-bottom: 0.5rem;">Mobile</div>
+              <div style="color: #3b82f6;">09</div>
+            </div>
+            
+            <div class="contact-card">
+              <div class="contact-icon">
+                <svg width="28" height="28" fill="white" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                </svg>
+              </div>
+              <div style="font-weight: 700; margin-bottom: 0.5rem;">Address</div>
+              <div style="color: #3b82f6;">Rosario, Tandag Surigao del Sur</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ojt">
+      <div class="content-grid">
+        <h2 style="font-size: 3.5rem; font-weight: 900; text-align: center; margin-bottom: 3rem; background: linear-gradient(135deg, #ffffff, #3b82f6); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: inline-block;">
+          OJT Experience Timeline
+        </h2>      
+        <div class="ojt-grid">
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 1</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JUNE 30, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\8e272117-229c-4a99-9f43-9c4d7b7fe40a.jfif" alt="Day 1" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">On our first day of OJT, my co-trainee and i went to our designated area at the Registrar's office. We introduced ourseleves to the staff and in return, all the personel warmly welcomed us and introduced themseleves as well.Sir loyd gave us a tour of the office and familiarizad us with its deffirent sections and functions.</p>
+          </div>
+
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 2</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 01, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\0c33cb89-9291-4f56-a512-7c76bba92e51.jfif" alt="Day 2" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">On the second day of our OJT, we assist in transporting a printer from the Registrar officd to the gymnasium,where the enrolment process was being conducted.We helped set up the printer,including installing the ink and ensuring everything is ready to use.After the set up we began assisting with the enrollment of first year student. .</p>
+          </div>
+
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 3</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 02, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\a5c6a616-d8ec-4c2d-93ca-2d539e7adf98.jfif" alt="Day 3" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">On the third day of out OJT,we continued assisting with the enrollment of first year students at the gymnasium.We were stationed at the table where students line up to recieve their  student admission form.</p>
+          </div>
+
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 4-7</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 03,to JULY 08, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\0fa3a73e-f4b7-4840-8e9f-32c08cb87ac3 (1).jfif" alt="Day 4" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">Similar to Day 3, We continued assisting with the enrollment of first year students in the gym.</p>
+          </div>
+
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 8-10</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 09-11, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\39cd4b36-8b05-4a72-af99-7487d4a6f324.jfif" alt="Days 5-20" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">We were assigned at the Registrar office to assist with the processing of first year student documents.Our tasks included writing the students names and surname on their envelopes, organizeing the contents, and sorting the envelopes alphabitacaly.</p>
+          </div>
+
+           <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 11</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 14, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\1eb9fa49-9bdb-4611-b4bd-cfc59e465d87.jfif" alt="Days 5-20" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">Since there is an event in the gym,we have a change of place which is in AVC,since it has not so wide place we are asked for help to guide the students.</p>
+          </div>
+           <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 12</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 15, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\0e84cd67-f183-4cca-8e3b-36ccb4ad318a.jfif" alt="Days 5-20" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">On the second day in AVC, We are encourage by our supervisors to try the enrollment program and approve some COR of the students.It was a nice and thrilling experiece so far.</p>
+          </div>
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 13-19</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 16-24, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\2c026ba3-3740-46f4-8ef0-243cf5e9e350.jfif" alt="Days 5-20" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">I continued working on the same task that i started on july 15 which helped me become more familiar with the workflow and process of student enrolment and COR approval.Each step gave me better understanding of how important accuracy and attention to detail are in administrative process.</em>.</p>
+          </div>
+          <div class="ojt-card">
+            <div class="ojt-header">
+              <h3 style="font-weight: 800; margin: 0;">Day 20</h3>
+              <span style="color: #3b82f6; font-weight: 700;">JULY 30, 2025</span>
+            </div>
+            <div class="ojt-image">
+              <img src="c:\Users\ALEXA RAMOS\Downloads\f505d0bf-2ec2-43f9-aa1c-3bd063881f7a.jfif" alt="Days 5-20" onerror="this.style.display='none';">
+            </div>
+            <p class="ojt-content">I worked on filling students records.I carefully organized and placed the documents in their proper folders to ensures everything was neat and easy to find.</em>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-layout">
+        <div class="profile-section">
+          <img src="C:\Users\ALEXA RAMOS\Downloads\275ba919-f507-4c48-8751-6b0df8635567.jfif" alt="Jether Seraspe" class="profile-img" onerror="this.style.display='none';">
+          <h2 class="profile-name">Jether D. Seraspe</h2>
+            <svg width="20" height="20" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/>
+            </svg>
+          </a>
+        </div>
+
+          <div class="card">
+            <h3 style="font-size: 2rem; margin-bottom: 2rem; text-align: center;">About Me</h3>
+            <p style="font-size: 1.1rem; color: #d1d5db; line-height: 1.8; text-align: justify;">
+              I'm a passionate BSCS student who believes in the power of technology to create meaningful change. With a focus on modern web development and user experience design, I strive to build applications that not only function flawlessly but also inspire and delight users.
+            </p>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
